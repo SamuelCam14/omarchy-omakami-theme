@@ -1,0 +1,6 @@
+@define-color background rgba(16,16,16,0.0);
+@define-color foreground #f4f4f4;
+
+#waybar {
+  background-color: rgba(16,16,16,0.5)
+}
